@@ -31,7 +31,7 @@ The website that renders the pages is a separate project. It takes this content 
 
 ## Run the server's tests
 
-Node 22.18 or later and yarn 1.
+Node 24.22 or later and yarn 1.
 
 ```bash
 cd mcp
